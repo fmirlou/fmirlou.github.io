@@ -7,21 +7,21 @@
 window.SITE = {
   name: "Fariborz Mirlou",
   role: "Postdoctoral Research Associate, Max Planck Institute for Informatics",
-  metaTitle: "Fariborz Mirlou · Wearable and implantable bioelectronics and haptics",
-  metaDescription: "Postdoctoral research associate at the Max Planck Institute for Informatics. Wearable electronics for sensing and touch: battery-free sensors, flexible readers, microneedle and sweat patches, and haptic interfaces.",
-  tagline: "Wearable electronics for sensing and touch, from sweat-sensing patches for biomarkers to haptic interfaces.",
+  metaTitle: "Fariborz Mirlou · Wireless bioelectronics for closed-loop sensing and feedback",
+  metaDescription: "Postdoctoral researcher at the Max Planck Institute for Informatics. Wireless bioelectronics for closed-loop sensing and personalized feedback: battery-free sensors, wireless readers, sweat and microneedle patches, and haptic interfaces.",
+  tagline: "Wireless bioelectronics for closed-loop sensing and personalized feedback, from sweat and microneedle biosensors to haptic interfaces.",
 
   about: [
     "I design wearable and implantable electronics that read signals from the body: the sensors, the readout circuits, and the power systems that let them run without a battery. My PhD at Koç University focused on a wearable reader platform with power harvesting for continuous health monitoring. Along the way I worked on sweat-sensing patches, microneedle patches for interstitial fluid, smart contact lens electronics and wireless readers for passive sensors.",
     "After my PhD I worked in sensor technologies R&D at Beko Global, where the fabrication design and cleanroom characterization of MEMS temperature and pressure sensors were carried out in a team of five, with almost 700 devices on each silicon wafer.",
     "Since March 2026 I have been a postdoctoral research associate at the Max Planck Institute for Informatics in Saarbrücken, working on wearable haptic systems: vibrotactile hardware, perception studies and movement feedback.",
-    "My goal is to build a research group on wearable and implantable bioelectronics: battery-free sensors on and in the body, closed-loop systems that sense biomarkers in interstitial fluid and respond to them, and haptic feedback that returns information to the wearer, for example from prosthetic and robotic limbs."
+    "My goal is to build a research group in wireless bioelectronics for closed-loop sensing and personalized feedback. We will develop miniaturized, battery-free devices that combine biochemical and physical sensors, decide when a change in the wearer's physiology is real rather than a measurement artifact, and return timely feedback to the wearer. I aim to develop minimally invasive systems that link biomarker monitoring in interstitial fluid with controlled drug delivery."
   ],
 
   facts: [
     { label: "Now", value: "Postdoctoral Research Associate, Max Planck Institute for Informatics" },
     { label: "PhD", value: "Biomedical Sciences and Engineering, Koç University (2024)" },
-    { label: "Focus", value: "Wearable and implantable healthcare devices, wearable haptic interfaces, sensors, biomedical devices" }
+    { label: "Focus", value: "Wireless bioelectronics: wearable and implantable biosensors, microneedle sensing, closed-loop feedback" }
   ],
 
   email: "f.mirlou.edu@gmail.com",
