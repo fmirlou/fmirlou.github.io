@@ -6,7 +6,7 @@
 
 window.SITE = {
   name: "Fariborz Mirlou",
-  role: "Postdoctoral Research Associate, Max Planck Institute for Informatics",
+  role: "Postdoctoral Researcher, Sensorimotor Interaction Group, Max Planck Institute for Informatics",
   metaTitle: "Fariborz Mirlou · Wireless bioelectronics for closed-loop sensing and feedback",
   metaDescription: "Postdoctoral researcher at the Max Planck Institute for Informatics. Wireless bioelectronics for closed-loop sensing and personalized feedback: battery-free sensors, wireless readers, sweat and microneedle patches, and haptic interfaces.",
   tagline: "Wireless bioelectronics for closed-loop sensing and personalized feedback, from sweat and microneedle biosensors to haptic interfaces.",
@@ -14,7 +14,7 @@ window.SITE = {
   about: [
     "I design wearable and implantable electronics that read signals from the body: the sensors, the readout circuits, and the power systems that let them run without a battery. My PhD at Koç University focused on a wearable reader platform with power harvesting for continuous health monitoring. Along the way I worked on sweat-sensing patches, microneedle patches for interstitial fluid, smart contact lens electronics and wireless readers for passive sensors.",
     "After my PhD I worked in sensor technologies R&D at Beko Global, where the fabrication design and cleanroom characterization of MEMS temperature and pressure sensors were carried out in a team of five, with almost 700 devices on each silicon wafer.",
-    "Since March 2026 I have been a postdoctoral research associate at the Max Planck Institute for Informatics in Saarbrücken, working on wearable haptic systems: vibrotactile hardware, perception studies and movement feedback.",
+    "Since March 2026 I have been a postdoctoral researcher in the Sensorimotor Interaction Group of Dr. Paul Strohmeier at the Max Planck Institute for Informatics in Saarbrücken. I study how people use touch to perceive the movement of prosthetic limbs and supernumerary robotic arms, through vibrotactile hardware, perception studies and movement feedback.",
     "My goal is to build a research group in wireless bioelectronics for closed-loop sensing and personalized feedback. We will develop miniaturized, battery-free devices that combine biochemical and physical sensors, decide when a change in the wearer's physiology is real rather than a measurement artifact, and return timely feedback to the wearer. I aim to develop minimally invasive systems that link biomarker monitoring in interstitial fluid with controlled drug delivery."
   ],
 
@@ -62,10 +62,12 @@ window.SITE.education = [
 ];
 
 window.SITE.experience = [
-  { when: "2026 \u2013 now", title: "Postdoctoral Research Associate", where: "Max Planck Institute for Informatics, Saarbrücken",
-    note: "Wearable haptic systems: vibrotactile actuator arrays and drive electronics, perception studies, and haptic feedback for movement, including a supernumerary robotic limb." },
+  { when: "2026 \u2013 now", title: "Postdoctoral Researcher", where: "Sensorimotor Interaction Group, Max Planck Institute for Informatics, Saarbrücken",
+    note: "Wearable haptics, user studies, and feedback systems for prosthetic limbs and supernumerary robotic arms. Advisor: Dr. Paul Strohmeier." },
+  { when: "Current", title: "Scientific Consultant", where: "Athyx, Wearable Fitness Tech, Denmark",
+    note: "Leading manuscript preparation for the in vivo evaluation of a laser-based wearable lactate monitor developed by Dr. Peter Tran, in amateur and professional athletes." },
   { when: "2024 \u2013 2026", title: "Sensor Technologies R&D, Senior Engineer", where: "Beko Global, Istanbul",
-    note: "Led fabrication design and cleanroom characterization of MEMS temperature and pressure sensors in a team of five, with almost 700 sensors per wafer and performance comparable to off-the-shelf products." },
+    note: "Led the fabrication design and cleanroom characterization of MEMS temperature and pressure sensors, achieving performance comparable to commercial sensors, and applied sensor fusion to improve household appliances." },
   { when: "2021 \u2013 2026", title: "Cleanroom Researcher", where: "n2STAR, Istanbul",
     note: "Superuser of laser micromachining, PECVD, CVD, Parylene C coating, maskless lithography, mask alignment, profilometry, confocal microscopy, and wet and dry etching benches." },
   { when: "2020 \u2013 2024", title: "PhD Researcher", where: "Koç University, Istanbul",
