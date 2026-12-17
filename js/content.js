@@ -74,7 +74,7 @@ window.SITE.experience = [
     note: "Led the fabrication design and cleanroom characterization of MEMS temperature and pressure sensors, achieving performance comparable to commercial sensors, and applied sensor fusion to improve household appliances." },
   { when: "2021 \u2013 2026", title: "Cleanroom Superuser", where: "n2STAR Nanofabrication and Nanocharacterization Center, Koç University, Istanbul",
     note: "Superuser of laser micromachining, PECVD, CVD, Parylene C coating, maskless lithography, mask alignment, profilometry, confocal microscopy, and wet and dry etching benches." },
-  { when: "2020 \u2013 2024", title: "PhD Researcher", where: "Koç University, Istanbul",
+  { when: "2020 \u2013 2024", title: "PhD Fellow", where: "Koç University, Istanbul",
     note: "Wireless, battery-free and energy-harvesting wearables for sweat, interstitial-fluid and food monitoring, tested in vitro, in vivo and on the body." },
 ];
 
