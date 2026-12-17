@@ -24,7 +24,7 @@ window.SITE = {
     { label: "Focus", value: "Wireless bioelectronics: wearable and implantable biosensors, microneedle sensing, closed-loop feedback" }
   ],
 
-  email: "f.mirlou.edu@gmail.com",
+  email: "fariborz.mirlou@mpi-inf.mpg.de",
 
   /* Shown under "Contact": what kind of messages you welcome. */
   contactNote: "I am happy to hear from research groups about collaborations, and from students interested in wearable healthcare monitoring, sensing, and haptic interfaces. Email is the best way to reach me.",
