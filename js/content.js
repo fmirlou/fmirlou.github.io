@@ -48,7 +48,11 @@ window.SITE = {
     { group: "Microfabrication and cleanroom", items: ["Laser micromachining", "High-precision 3D printing", "PECVD / CVD", "Parylene C coating", "Maskless lithography", "Mask alignment", "Screen printing", "Profilometry", "Confocal microscopy", "Wet and dry etching"] },
   ],
 
-    links: [ { label: "CV (PDF)", href: "assets/FM_CV.pdf" } ]
+      links: [
+    { label: "CV (PDF)", href: "assets/FM_CV.pdf" },
+    { label: "MPI profile", href: "https://people.mpi-inf.mpg.de/~fmirloum/" },
+    { label: "Personal email: f.mirlou.edu@gmail.com", href: "mailto:f.mirlou.edu@gmail.com" }
+  ]
 };
 
 /*
