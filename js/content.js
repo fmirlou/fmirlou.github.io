@@ -68,7 +68,7 @@ window.SITE.education = [
 window.SITE.experience = [
   { when: "2026 \u2013 now", title: "Postdoctoral Researcher", where: "Sensorimotor Interaction Group, Max Planck Institute for Informatics, Saarbrücken",
     note: "Wearable haptics, user studies, and feedback systems for prosthetic limbs and supernumerary robotic arms. Advisor: Dr. Paul Strohmeier." },
-  { when: "Current", title: "Scientific Consultant", where: "Athyx, Wearable Fitness Tech, Denmark",
+  { when: "2026 \u2013 now", title: "Scientific Consultant", where: "Athyx, Wearable Fitness Tech, Denmark",
     note: "Leading manuscript preparation for the in vivo evaluation of a laser-based wearable lactate monitor developed by Dr. Peter Tran, in amateur and professional athletes." },
   { when: "2024 \u2013 2026", title: "Sensor Technologies R&D, Senior Engineer", where: "Beko Global, Istanbul",
     note: "Led the fabrication design and cleanroom characterization of MEMS temperature and pressure sensors, achieving performance comparable to commercial sensors, and applied sensor fusion to improve household appliances." },
