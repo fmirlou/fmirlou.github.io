@@ -57,7 +57,7 @@ function apply(file, html) {
 // home
 const person = {
   "@context": "https://schema.org", "@type": "Person", name: SITE.name,
-  jobTitle: "Postdoctoral Research Associate", worksFor: { "@type": "Organization", name: "Max Planck Institute for Informatics" },
+  jobTitle: "Postdoctoral Researcher", worksFor: { "@type": "Organization", name: "Max Planck Institute for Informatics" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Koç University" },
   sameAs: [SITE.scholar, ...(SITE.links || []).map((l) => l.href)].filter(Boolean),
   ...(origin ? { url: origin + "/" } : {})
